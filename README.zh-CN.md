@@ -1,4 +1,4 @@
-# meteor-shower-post
+# meteor-shower-editor
 
 [English](./README.md) | 简体中文
 
@@ -103,13 +103,13 @@ python scripts/render_16bit_layers.py \
 
 ## 作为 AI Agent Skill 安装使用
 
-- **Antigravity**：将本仓库文件夹复制到 `<你的工作区>/.agents/skills/meteor-shower-post/`（项目级）或 `~/.gemini/config/skills/meteor-shower-post/`（全局）。
+- **Antigravity**：将本仓库文件夹复制到 `<你的工作区>/.agents/skills/meteor-shower-editor/`（项目级）或 `~/.gemini/config/skills/meteor-shower-editor/`（全局）。
 - **其他兼容 Skill 规范的 Agent**：保持 `SKILL.md`、`scripts/` 和 `references/` 位于同一根目录即可。
 
 ## 目录结构
 
 ```text
-meteor-shower-post/
+meteor-shower-editor/
 ├── SKILL.md                          # Agent Skill 定义与五阶段流程
 ├── README.md                         # 英文说明
 ├── README.zh-CN.md                   # 中文说明

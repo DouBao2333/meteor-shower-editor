@@ -1,5 +1,5 @@
 ---
-name: meteor-shower-post
+name: meteor-shower-editor
 description: >-
   End-to-end post-processing workflow for untracked astrophotography meteor
   shower RAW sequences (Sony ARW and other Siril-supported RAW formats):
@@ -13,7 +13,7 @@ description: >-
   frames across Earth's rotation, or produce layered meteor shower TIFFs.
 ---
 
-# Meteor Shower Post-Processing (`meteor-shower-post`)
+# Meteor Shower Post-Processing (`meteor-shower-editor`)
 
 Turn thousands of untracked meteor shower RAW exposures into clean, full-resolution 16-bit linear layered TIFFs for final grading in Photoshop / Lightroom.
 
