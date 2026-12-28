@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large astrophotography & raw assets (never commit!)
+*.ARW
+*.arw
+*.DNG
+*.dng
+*.CR2
+*.CR3
+*.NEF
+*.RAF
+*.ORF
+*.RW2
+*.fit
+*.fits
+*.seq
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.png
+*.psd
+*.psb
+*.mp4
+*.MP4
+
+# Working directories
+_tmp_*/
+work/
+output/
+sheets/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
